@@ -60,7 +60,9 @@ test:
     - r-matrix
     - {{ compiler('m2w64_c') }}    # [win]
     - {{ compiler('m2w64_cxx') }}  # [win]
+    - {{ posix }}coreutils         # [win]
     - {{ posix }}make              # [win]
+    - {{ posix }}sed               # [win]
   source_files:
     - tests/
   commands:
